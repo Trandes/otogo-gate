@@ -399,3 +399,23 @@ FodyWeavers.xsd
 
 # JetBrains Rider
 *.sln.iml
+# Dados locais do Otogo Gate
+Data/
+Backup/
+pessoas.json
+historico.json
+
+# Publicações e instaladores
+publish/
+Publish/
+OtogoGatePublish/
+*.rar
+*.zip
+
+# Arquivos locais do Visual Studio
+.vs/
+bin/
+obj/
+*.user
+*.suo
+*.csproj.user
